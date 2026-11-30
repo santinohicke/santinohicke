@@ -80,4 +80,4 @@ También: mi [homelab](https://github.com/santinohicke/homelab-infrastructure) (
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/santinohicke) · [X](https://x.com/santinohicke)
+[LinkedIn](https://www.linkedin.com/in/santinohicke) · [X](https://x.com/santinohicke) · [santinohick@gmail.com](mailto:santinohick@gmail.com)
