@@ -1,6 +1,6 @@
 # Hola, soy Santino 👋
 
-Estudiante de Ingeniería Informática en la UCA (Buenos Aires). Construyo herramientas con IA y agentes, y las llevo hasta producción. Todo lo que hice está en **[santinohicke.pages.dev](https://santinohicke.pages.dev)**.
+Estudiante de Ingeniería Informática en la UCA (Buenos Aires). Construyo herramientas con IA, agentes y Solana, y las llevo hasta producción. Todo lo que hice está en **[santinohicke.com](https://santinohicke.com)**.
 
 🥈 **2.º puesto en Argentina** en la Dev3pack Global Hackathon 2026 con [Novate](https://github.com/santinohicke/novate).
 
